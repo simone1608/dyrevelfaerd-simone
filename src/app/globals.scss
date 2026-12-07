@@ -1,5 +1,6 @@
 @use "../style/header";
 @use "../style/footer";
+@use "../style/newsletter";
 
 * {
   margin: 0;
@@ -9,7 +10,7 @@
 
 :root {
   --color-dark-green: #193F32;
-  --color-light-green: #41574C;
+  --color-light-green: #e6eddf;
   --color-background: #f7f6ef;
   --color-box: #FFFFFF;
   --color-heading: #193F32;
