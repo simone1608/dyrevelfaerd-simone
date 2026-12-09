@@ -1,12 +1,13 @@
-import AdoptBanner from "../../components/AdoptBanner";
 import EmergencyBanner from "../../components/EmergencyBanner";
+import VolunteerContent from "../../components/VolunteerContent";
 import Newsletter from "../../components/Newsletter";
+import AdoptBanner from "../../components/AdoptBanner";
 
 export default function Volunteer() {
     return (
         <main className="volunteer">
             <EmergencyBanner />
-            {/* Volunteer content goes here */}
+            <VolunteerContent />
             <Newsletter />
             <AdoptBanner />
         </main>
